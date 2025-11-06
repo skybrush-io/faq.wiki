@@ -6,4 +6,4 @@ No, by default all drones follow preprogrammed flight paths individually, which 
 
 Yes, if your national aviation authority requires a dual layer geofence, it can be set up using the Skybrush firmware parameters starting with `SHOW_HFENCE_...`, documented [here](https://doc.collmot.com/public/skybrush-firmware-doc/latest/appendix/arducopter_show_params.html#_show_hfence_en_hard_fence_enabledisable). 
 
-Additionally, you can also setup a bubble geofence as a third layer. For a more detailed description about setting up geofeonces, see the [Skybrush firmare documentation](https://doc.collmot.com/public/skybrush-firmware-doc/latest/configuration/geofence.html).
+Additionally, you can also setup a bubble geofence as a third layer. For a more detailed description about setting up geofences, see the [Skybrush firmare documentation](https://doc.collmot.com/public/skybrush-firmware-doc/latest/configuration/geofence.html).
