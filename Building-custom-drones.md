@@ -11,7 +11,9 @@ For outdoor shows, **Skybrush** works with practically any drone that is able to
 For indoor shows, **Skybrush** currently supports drones based on the flight controllers of the [Crazyflie](https://bitcraze.io) ecosystem, both the "stock" Crazyflie and larger drones based on the Crazyflie Bolt. We use a modified version of the Crazyflie firmware and we publish its source code [on Github](https://github.com/skybrush-io/crazyflie-firmware) as well. You need to compile and install our modified version on your drone in order to ensure full compatibility. We publish pre-compiled versions of the firmware for the stock Crazyflie and several suggested Bolt-based builds.
 
 
-## If I decide to build a custom light show drone, what basic components are required?
+## If I decide to build a custom light show drone, what components are required?
+
+If you wish to make your drones compatible with Skybrush, contact us to do it together to become trusted partners! If you wish to try it on your own, these are the basic components needed:
 
 1. A [flight controller](#what-flight-controller-can-i-use-with-skybrush-firmware) running Ardupilot 
 2. A [WiFi module](#what-wifi-module-do-i-need-on-the-drone) to connect to the ground station running Live
@@ -20,13 +22,6 @@ For indoor shows, **Skybrush** currently supports drones based on the flight con
 5. A [light fixture](#what-kinds-of-light-fixtures-does-skybrush-firmware-support)
 6. An optional [SiK radio](#what-is-a-sik-radio-and-what-does-it-do)
 7. An optional [pyro device](#what-kinds-of-pyro-devices-does-skybrush-firmware-support)
-
-
-## What support options and assistance are available?
-
-If you operate an existing drone fleet using another software platform and are considering switching to Skybrush, or if you manufacture drones for commercial distribution and would like to ensure compatibility with Skybrush, please contact us to explore potential cooperation opportunities and available support options.
-
-For individuals building drones for their own use, one-on-one support and personal consultations are not currently available. We encourage you to post your questions in the #custom-builds channel on our [Discord server](https://skybrush.io/r/discord), where our technical team and community members will provide assistance and share their expertise with you.
 
 
 ## What flight controller can I use with Skybrush firmware?
