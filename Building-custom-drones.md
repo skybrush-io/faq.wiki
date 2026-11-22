@@ -22,6 +22,13 @@ For indoor shows, **Skybrush** currently supports drones based on the flight con
 7. An optional [pyro device](#what-kinds-of-pyro-devices-does-skybrush-firmware-support)
 
 
+## What support options and assistance are available?
+
+If you operate an existing drone fleet using another software platform and are considering switching to Skybrush, or if you manufacture drones for commercial distribution and would like to ensure compatibility with Skybrush, please contact us to explore potential cooperation opportunities and available support options.
+
+For individuals building drones for their own use, one-on-one support and personal consultations are not currently available. We encourage you to post your questions in the #custom-builds channel on our [Discord server](https://skybrush.io/r/discord), where our technical team and community members will provide assistance and share their expertise with you.
+
+
 ## What flight controller can I use with Skybrush firmware?
 
 You will need a flight controller capable of running Ardupilot firmware that includes a micro SD card slot. The SD card has a file system where Skybrush stores the show trajectory. Ardupilot also stores its log files on the SD card. It is best to purchase a flight controller that has 2MB of internal flash memory to accommodate the Skybrush firmware as it is getting increasingly harder to fit the firmware in smaller 1MB boards. Boards with 2MB flash also tend to have more RAM, which can be important if you want to drive many NeoPixel LEDs as the signals needed to drive these LEDs need more RAM.
